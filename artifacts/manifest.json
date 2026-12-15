@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-15T15:28:24Z",
+  "harness": {
+    "name": "ple-submission",
+    "model_api": "openai-compatible/deepseek-flash",
+    "tree": "48d14ba0a897bcb75c978802085f3697a3c1268e7267d7fffa0df825461b4b13",
+    "files": {
+      ".gitignore": "100644 c5cf791ccd216691f819c1f3af27f34793fecdf2",
+      "LICENSE": "100644 d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "README.md": "100644 105b6f9ee35f5b4c45e4e8949407479956e33d26",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100644 be44f0ac6354b78b7f221d2f342cad665f54543d",
+      "submission.yaml": "100644 3f7b278d0b0193d93d3d4235e959c3cbdcf3af70",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "d132036f30d8db7feef228ff194472964e76014a",
+    "dirty": true
+  },
+  "tasks": {
+    "wind-diaphragm-shear": {
+      "run": "phase4-ds-wind",
+      "trial": "wind-diaphragm-shear__dSoL2Zf",
+      "ended": "ok",
+      "reward": 0.247619,
+      "tree": "48d14ba0a897bcb75c978802085f3697a3c1268e7267d7fffa0df825461b4b13",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "2d4b374e4147de0c35c7dc5c6c8f5050a5f047a4"
+      },
+      "final_message": "5c6409d4f9fd3c945d0ac35914152bb0c3dbfa0f",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}

@@ -66,6 +66,8 @@ DIRECT_MCP_CHARS = 40_000
 MAX_TOOLS = 128
 KEEP_RECENT_RESULTS = 12
 FINISH_MARGIN_SEC = 180
+# Backoff waits (seconds) between retryable model-call failures; once exhausted,
+# retries continue at RETRY_WAITS[-1] until the task time budget runs out.
 RETRY_WAITS = (5, 15, 30, 60, 120)
 # How endpoints word an error saying the conversation no longer fits (xAI's:
 # "maximum prompt length is N but the request contains M tokens"). OpenAI's
@@ -1057,9 +1059,11 @@ class Agent:
   ) -> Reply:
     """Streams one model completion with retries and context-limit recovery.
 
-    Stops streaming `reserve` seconds before the task deadline. Automatically
-    adapts token limit parameters, shrinks output ceilings, or compacts the
-    conversation when the endpoint reports a context-length error.
+    Stops streaming `reserve` seconds before the task deadline. Retries
+    transient failures using `RETRY_WAITS` and then every `RETRY_WAITS[-1]`
+    seconds until the time budget runs out. Automatically adapts token limit
+    parameters, shrinks output ceilings, or compacts the conversation when the
+    endpoint reports a context-length error.
 
     Args:
       tool_choice: OpenAI `tool_choice` value (`"auto"` or `"none"`).
@@ -1073,10 +1077,8 @@ class Agent:
       OutOfTime: If a transient error occurs and there is not enough time left
         to wait and retry.
       CutOff: If the response is still streaming when `reserve` is reached.
-      openai.APIError: If a non-retryable API error occurs or retries are
-        exhausted.
-      StreamCut: If every stream, retries included, ends without a finish
-        reason.
+      openai.APIError: If a non-retryable API error occurs.
+      StreamBadRequest: If an in-stream bad request error cannot be remedied.
     """
     reserve = self.finish_margin if reserve is None else reserve
     waits = iter(RETRY_WAITS)
@@ -1100,9 +1102,7 @@ class Agent:
       # a connection error, a timeout, or a stream that errored or ended early
       except (openai.APIError, StreamCut) as exc:
         failure = exc
-      wait = next(waits, None)
-      if wait is None:
-        raise failure
+      wait = next(waits, RETRY_WAITS[-1])
       left = self.session.time_left()
       if left is not None and left - wait < reserve:
         await self.session.log(
