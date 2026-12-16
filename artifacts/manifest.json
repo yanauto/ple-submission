@@ -1,7 +1,7 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-16T10:02:49Z",
+  "created": "2026-12-16T11:20:55Z",
   "harness": {
     "name": "ple-submission",
     "model_api": "google-cloud/gemini-4-neon",
@@ -90,16 +90,30 @@
       "skipped": []
     },
     "frame-extension-method": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "phase7-frame-extension-method",
       "trial": "frame-extension-method__rRPanke",
       "ended": "ok",
       "reward": 0.7894,
       "tree": "5b984abbd0644d545a0aaf646a50c476062f5b96f4ddbfe58045f444fb370c21",
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/field_eng__constructability_4d__blind/output/submission.zip": "cbf9b0218fbebae580de817c56f6f12aa025f953"
       },
       "final_message": "90a01ee9dc95482ecfbaaf1d0862b860922fa03a",
+      "deleted": [],
+      "skipped": []
+    },
+    "mv-conveyance-study": {
+      "run": "phase7-mv-conveyance-study",
+      "trial": "mv-conveyance-study__xSTBDrB",
+      "ended": "ok",
+      "reward": 0.340962,
+      "tree": "5b984abbd0644d545a0aaf646a50c476062f5b96f4ddbfe58045f444fb370c21",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip": "fef7d6be2657a47afbb1f274e96f7a64b5a8d24e"
+      },
+      "final_message": "1f180f58fd1311ce69a3efeafacab2e1b3b2b846",
       "deleted": [],
       "skipped": []
     }
