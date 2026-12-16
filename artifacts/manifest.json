@@ -1,7 +1,7 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-16T08:04:12Z",
+  "created": "2026-12-16T09:08:26Z",
   "harness": {
     "name": "ple-submission",
     "model_api": "google-cloud/gemini-4-neon",
@@ -48,16 +48,30 @@
       "skipped": []
     },
     "data-hall-mep-routing": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "phase7-data-hall-mep-routing",
       "trial": "data-hall-mep-routing__Dezxxuf",
       "ended": "ok",
       "reward": 0.0,
       "tree": "5b984abbd0644d545a0aaf646a50c476062f5b96f4ddbfe58045f444fb370c21",
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py": "7b859b9f80c28fc0aeafc434f3c68ae0513ea89d"
       },
       "final_message": "a48f6ff2f50f2a0e5704c8f015baad50313d8f35",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing-offset": {
+      "run": "phase7-data-hall-mep-routing-offset",
+      "trial": "data-hall-mep-routing-offset__bjD36Sy",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "5b984abbd0644d545a0aaf646a50c476062f5b96f4ddbfe58045f444fb370c21",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py": "f7e468e716592d800b322d4719c6a6f36324d546"
+      },
+      "final_message": "d95e6c34a8074f41ae19daff69c98730979502e0",
       "deleted": [],
       "skipped": []
     }
