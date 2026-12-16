@@ -1,7 +1,7 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-16T09:08:26Z",
+  "created": "2026-12-16T09:30:27Z",
   "harness": {
     "name": "ple-submission",
     "model_api": "google-cloud/gemini-4-neon",
@@ -62,16 +62,30 @@
       "skipped": []
     },
     "data-hall-mep-routing-offset": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "phase7-data-hall-mep-routing-offset",
       "trial": "data-hall-mep-routing-offset__bjD36Sy",
       "ended": "ok",
       "reward": 0.0,
       "tree": "5b984abbd0644d545a0aaf646a50c476062f5b96f4ddbfe58045f444fb370c21",
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py": "f7e468e716592d800b322d4719c6a6f36324d546"
       },
       "final_message": "d95e6c34a8074f41ae19daff69c98730979502e0",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-center-site-model": {
+      "run": "phase7-data-center-site-model",
+      "trial": "data-center-site-model__KKRCkap",
+      "ended": "ok",
+      "reward": 1.0,
+      "tree": "5b984abbd0644d545a0aaf646a50c476062f5b96f4ddbfe58045f444fb370c21",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "app/files/frontier__DCBim__p6_002/submission/model.ifc": "6a573834959297298ef90e92b492a66342f49d4e"
+      },
+      "final_message": "a51df02368c909186c0335c760918e4923d63803",
       "deleted": [],
       "skipped": []
     }
