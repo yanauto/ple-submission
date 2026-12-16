@@ -1,7 +1,7 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-16T09:30:27Z",
+  "created": "2026-12-16T10:02:49Z",
   "harness": {
     "name": "ple-submission",
     "model_api": "google-cloud/gemini-4-neon",
@@ -76,16 +76,30 @@
       "skipped": []
     },
     "data-center-site-model": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "phase7-data-center-site-model",
       "trial": "data-center-site-model__KKRCkap",
       "ended": "ok",
       "reward": 1.0,
       "tree": "5b984abbd0644d545a0aaf646a50c476062f5b96f4ddbfe58045f444fb370c21",
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "app/files/frontier__DCBim__p6_002/submission/model.ifc": "6a573834959297298ef90e92b492a66342f49d4e"
       },
       "final_message": "a51df02368c909186c0335c760918e4923d63803",
+      "deleted": [],
+      "skipped": []
+    },
+    "frame-extension-method": {
+      "run": "phase7-frame-extension-method",
+      "trial": "frame-extension-method__rRPanke",
+      "ended": "ok",
+      "reward": 0.7894,
+      "tree": "5b984abbd0644d545a0aaf646a50c476062f5b96f4ddbfe58045f444fb370c21",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/field_eng__constructability_4d__blind/output/submission.zip": "cbf9b0218fbebae580de817c56f6f12aa025f953"
+      },
+      "final_message": "90a01ee9dc95482ecfbaaf1d0862b860922fa03a",
       "deleted": [],
       "skipped": []
     }

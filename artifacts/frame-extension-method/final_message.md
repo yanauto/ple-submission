@@ -1,0 +1,24 @@
+The complete constructability and temporary-works method package for the three-lift reinforced concrete frame extension over the occupied ground floor has been generated, independently verified, and packaged into `/filesystem/field_eng__constructability_4d__blind/output/submission.zip`.
+
+### Deliverables Written & Packaged
+
+All six required files reside in `/filesystem/field_eng__constructability_4d__blind/output/` and are archived inside `/filesystem/field_eng__constructability_4d__blind/output/submission.zip`:
+
+1. **`/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv`** — Complete 294-activity 4D programme preserving every issued `activity_id`, duration, crane hours, crew type, and all 308 non-negotiable precedence dependencies from `programme/activity_list.csv`, with exact recomputed `workspace_volume_cf`.
+2. **`/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv`** — All 42 zone-lift lateral stability verifications (`demand_lb = max(12 × wind_exposed_sf, 0.02 × design_load × area_sf)`), with 32 zone-lifts using cured `adjacent_diaphragm` (strictly after the adjacent zone passes its early-strike age) and 10 starting zone-lifts using `XB-1` `temporary_bracing` (all `verdict = pass`).
+3. **`/filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv`** — All 42 zone-lift occupancy, shoring, laydown, and crane-hour summaries derived directly from and verified against `construction_sequence.csv`.
+4. **`/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json`** — Complete temporary-works design record (`designer`, `drawing_reference`, and all 42 `zone_lifts` covering `shoring`, `reshore`, `scaffold`, `bracing`, and `crane`).
+5. **`/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv`** — 124 genuine applied requirements from **TWP-09 Revision C** (including all 31 parameters of `TWP-09_parameters.csv`) and the adopted OSHA standards (**29 CFR 1926.451**, **.450**, **.703**, **.250**, **.34**, and **.1408**), with zero citations to superseded documents (`TWP-09 rev B`, `baseline programme rev A`) or out-of-scope documents (`MS-14`).
+6. **`/filesystem/field_eng__constructability_4d__blind/output/method_note.md`** — 1,545-word engineering method note addressing document precedence, the early-strike-plus-reshoring strategy, governing constraints by zone/band/level, engineering and programme margins, and the LivingBIM CC BY 4.0 attribution (`DOI 10.5281/zenodo.17934615`).
+
+### Key Engineering & 4D Verification Results
+
+- **Programme & Resource Peaks (verified day-by-day across days 0–250):**
+  - Final activity completion (makespan): **day 199 / 250** (51-day margin); mean zone-lift finish day **94.21**; total package price **41,252 units**.
+  - Final reshore removal: **day 218 / 250** (32-day margin); upper lifts in each zone wait until the lower lift's 28-day reshore removal completes.
+  - Peak daily crane hours: **9.83 / 10.0 hr/day**; peak gangs: **7 / 8**; peak laydown: **15 / 16 units** (both half-open and inclusive); peak stair-core zones shored: **1 / 1**.
+  - Peak daily shoring + reshoring stock: **3,572.0 sf** (non-overlapping) / **3,591.6 sf** (conservative strike-day overlap) `<= 3,600.0 sf`; peak daily scaffold face: **109.86 / 120.0 ft**.
+- **Temporary-Works Summary:**
+  - **Shoring & Reshoring:** `SP-16` posts (`16.0 ft` max extension `>= 13.84 ft`, `6,000 lb` capacity) at `3.5 ft` centres on occupied L2 bands A–C (`4,748.10 lb/post`) and crane-and-bucket bands E–G (`4,870.60 lb/post`), and `4.0 ft` centres on unoccupied pump zones (`5,961.60 lb/post`), laid out on full rectangular grids; early strike at `7d` (`M40-PUMP`) / `4d` (`M50-HE`) with concurrent `RS-16` reshoring at `8.0 ft × 8.0 ft` centres retained until 28-day full strength.
+  - **Perimeter Scaffolds:** `SF-3` (3 `PL-95` planks/bay = `28.5 in`, `4,500 lb` capacity) for light- and medium-duty bands A–D, and `SF-5` (6 `PL-95` planks/bay = `57.0 in`, `9,000 lb` capacity) for heavy-duty bands E–G; `hook_on_ladder` with intermediate rest platforms on L3/L4 (`>35 ft`), `42.0 in` guardrails, `12.0 in` front-edge gap, mudsills (`<= 1,541.0 psf <= 2,000 psf`), and horizontal-member wall ties (`[13.0]`, `[13.0, 32.5]`, `[13.0, 32.5, 52.0]` ft on `SF-3`; `[]`, `[19.5]`, `[19.5, 45.5]` ft on `SF-5`, with 3 tie columns on 35-ft Band B scaffolds).
+  - **Tower Crane & Power Line Safety:** Single crane at `CP-C` (`max radius 105.14 ft <= 140 ft`), all lifts within rated capacity including Band D's `13,674 lb` column picks (`16,114.4 lb` rated capacity), operated under **29 CFR 1926.1408 Option 3** with `10.0 ft` Table A minimum approach to the 34.5 kV north-boundary line and a `140.0 ft` demarcated work-zone radius (`<= 145.0 ft` limit).
